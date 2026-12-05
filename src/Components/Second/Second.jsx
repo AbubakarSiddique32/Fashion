@@ -220,6 +220,7 @@ const Second = () => {
         <h4>Heading</h4>
         <a>Hey</a>
         <h5>Heading</h5>
+        <p>Town Race is going to happen</p>
       </div>
     </div>
   );
