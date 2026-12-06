@@ -224,6 +224,7 @@ const Second = () => {
         <h5>Ok lets do a race for win</h5>
         <h6>Heading Six is next</h6>
         <p>Paragraph</p>
+        <h5>Headingggg</h5>
       </div>
     </div>
   );
