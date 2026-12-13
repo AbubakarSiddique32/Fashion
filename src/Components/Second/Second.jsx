@@ -237,6 +237,7 @@ const Second = () => {
         <a>All Right</a>
         <h5>Headinggggggggg</h5>
         <p>Paragraphhhhhhhhhhhh</p>
+        <h6>OK</h6>
         
         
       </div>
