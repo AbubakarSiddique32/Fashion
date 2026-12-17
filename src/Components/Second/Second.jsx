@@ -250,7 +250,7 @@ const Second = () => {
         <h5>Heyyyyyyyyyyyyy</h5>
         <p>paragraphhhhhhhh</p>
         <h4>heading </h4>
-        
+        <p>Paragraph</p>
         </div>
         
         
