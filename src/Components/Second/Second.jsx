@@ -268,6 +268,7 @@ const Second = () => {
         <ul>
           <li>ok</li>
           <li>lets gooo</li>
+          <li>Home</li>
         </ul>
         </div>
         
