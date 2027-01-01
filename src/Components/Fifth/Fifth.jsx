@@ -7,6 +7,9 @@ function Fifth() {
 
             <h1>Fifth Component</h1>
             <p>Pargraph</p>
+            <p>Hey How are you</p>
+            <a>Click ME</a>
+            <button>Button</button>
          </div>
 
     </div>
